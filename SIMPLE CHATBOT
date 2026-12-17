@@ -1,0 +1,25 @@
+
+print("Welcome to Python Chatbot!")
+print("Type 'bye' to exit.")
+
+while True:
+    message = input("\nYou: ").lower()
+
+    if message == "hello":
+        print("Bot: Hello! How are you?")
+
+    elif message == "how are you":
+        print("Bot: I am fine. Thank you!")
+
+    elif message == "what is your name":
+        print("Bot: I am Python Chatbot.")
+
+    elif message == "help":
+        print("Bot: How can I help you?")
+
+    elif message == "bye":
+        print("Bot: Goodbye!")
+        break
+
+    else:
+        print("Bot: Sorry, I don't understand.")
